@@ -614,7 +614,7 @@ Nous planifions **4 releases majeures** alignées avec les sprints:
 
 **Fonctionnalités**:
 - ✅ Authentification complète (inscription, connexion, déconnexion)
-- ✅ Gestion de 3 rôles (User, Moderator, Admin)
+- ✅ Gestion de 3 rôles (User, Admin)
 - ✅ CRUD Clients démarré (liste + ajout)
 - ✅ Pipeline CI/CD opérationnel
 
